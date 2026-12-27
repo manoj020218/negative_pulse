@@ -1,0 +1,29 @@
+﻿Item,Designators,Qty,Value,Package,Mount,Part rule,Spec / note for the assembler,Example part,Fit
+1,"C2, C7",2,100nF / 50V,C_0805_2012Metric,SMT bottom,GENERIC,100 nF 50 V 0805 X7R.,,Fit
+2,"C3, C6",2,10uF / 16V,C_0805_2012Metric,SMT bottom,SPEC MUST MATCH,10 uF 16 V 0805 X5R / X7R.,,Fit
+3,C4,1,100nF / 50V,C_1206_3216Metric,SMT bottom,GENERIC,"100 nF 50 V X7R, 1206 (a track runs under it, do not change size).",,Fit
+4,D1,1,RS1MF,D_SMAF_YFW,SMT bottom,SPEC MUST MATCH,"Fast diode SMAF 1 A 1000 V, band to T1. US1MF is a faster drop-in. M7 / 1N4007 must NOT be used here.",RS1MF,Fit
+5,D2,1,M7,D_SMA,SMT bottom,SPEC MUST MATCH,"DO NOT FIT for now (owner). Optional lock freewheel diode, SMA, band as printed.",M7,DNP
+6,"D3, D4",2,1N4148W,D_SOD-123,SMT bottom,GENERIC,"SOD-123, band as printed.",1N4148W,Fit
+7,D5,1,BZT52C5V1,D_SOD-123,SMT bottom,SPEC MUST MATCH,"5.1 V zener SOD-123, band as printed.",BZT52C5V1,Fit
+8,Q1,1,S8050 (SOT-23),SOT-23,SMT bottom,SPEC MUST MATCH,"NPN SOT-23, pin 1 B / 2 E / 3 C, 500 mA.",S8050 (J3Y) / BC817-40,Fit
+9,R1,1,2.2k,R_0805_2012Metric,SMT bottom,GENERIC,"5 % or 1 %, 0805.",,Fit
+10,"R3, R4",2,22k,R_1206_3216Metric,SMT bottom,GENERIC,"5 % or 1 %, 1206 0.25 W. Tracks run under the 1206 parts, do not change size.",,Fit
+11,"R5, R7, R8, R13",4,1k,R_1206_3216Metric,SMT bottom,GENERIC,"5 % or 1 %, 1206 0.25 W. Tracks run under the 1206 parts, do not change size.",,Fit
+12,"R6, R12",2,10k,R_0805_2012Metric,SMT bottom,GENERIC,"5 % or 1 %, 0805.",,Fit
+13,R9,1,10R,R_1206_3216Metric,SMT bottom,GENERIC,"5 % or 1 %, 1206 0.25 W. Tracks run under the 1206 parts, do not change size.",,Fit
+14,R10,1,1.5k,R_1206_3216Metric,SMT bottom,GENERIC,"5 % or 1 %, 1206 0.25 W. Tracks run under the 1206 parts, do not change size.",,Fit
+15,U2,1,CH32V003J4M6,SOIC-8_3.9x4.9mm_P1.27mm,SMT bottom,EXACT PART,"RISC-V MCU SOP-8. Supplied blank, Jenix flashes it.",WCH CH32V003J4M6,Fit
+16,C1,1,47uF / 25V,CP_Radial_D5.0mm_P2.00mm,THT top,GENERIC,"47 uF 25 V electrolytic, 5 mm body, 2 mm pitch.",,Fit
+17,C5,1,1000uF / 63V,CP_Radial_D18.0mm_P7.50mm,THT top,SPEC MUST MATCH,"1000 uF 63 V 105 C, 7.5 mm pitch, body 16 or 18 mm. POSITIVE goes to the + mark (GND net). Do NOT fit 50 V or lower.",Low-ESR 105 C type,Fit
+18,D6,1,POWER / GREEN,LED_D3.0mm,THT top,GENERIC,LED 3 mm GREEN diffused. Flat side = cathode.,,Fit
+19,D7,1,STATUS / RED,LED_D3.0mm,THT top,GENERIC,LED 3 mm RED diffused. Flat side = cathode.,,Fit
+20,J1,1,12V / GND / T1,Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical,THT top,SPEC MUST MATCH,3-pin 2.54 mm polarised header.,KF2510-3A / KK-254,Fit
+21,J2,1,CUSTOMER 6 x 5.08,"TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",THT top,SPEC MUST MATCH,"5.08 mm screw terminal, 3 pieces of 2-way side by side. Wire entry faces the board edge.",KF301-2P / KF128-5.08-2P,Fit
+22,J3,1,RF RX GND/D/D/VDD,PinHeader_1x04_P2.54mm_Vertical,THT top,GENERIC,"433 MHz receiver module, soldered direct or on a 1x4 socket. Match GND and VDD print.","IPS300 / RXB type, 4 pin",Fit
+23,J4,1,PROG 5V/GND/SWIO,PinHeader_1x03_P2.54mm_Vertical,THT top,GENERIC,DO NOT FIT. Programming pads only.,,DNP
+24,K1,1,SRD-12VDC-SL-C,Relay_SPDT_SANYOU_SRD_Series_Form_C,THT top,SPEC MUST MATCH,"Relay 12 V coil 400 R, SPDT sealed. Same part the owner tested.",Songle SRD-12VDC-SL-C,Fit
+25,R2,1,22R / 2W,R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal,THT top,SPEC MUST MATCH,"22 R 2 W flameproof metal oxide or wirewound, 20 mm lead pitch. Lift 2 mm off the board. No carbon film.",,Fit
+26,SW1,1,LEARN 6x6,SW_PUSH_6mm_H5mm,THT top,GENERIC,"Tactile switch 6x6 mm through-hole, actuator height to suit enclosure (5 mm drawn).",,Fit
+27,U1,1,78L05,TO-92_Inline_Wide,THT top,SPEC MUST MATCH,"5 V 100 mA regulator TO-92, pins 1 OUT / 2 GND / 3 IN, 30 V input.",L78L05ACZ / UTC 78L05,Fit
+28,U3,1,PC817C,DIP-4_W7.62mm,THT top,SPEC MUST MATCH,"Optocoupler DIP-4, CTR rank C (200 % or more).",PC817C / EL817C / LTV-817C,Fit
