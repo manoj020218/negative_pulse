@@ -1,7 +1,7 @@
 # Firmware 0.10.0: fire once on press
 
 > **RESUME HERE (updated 2026-12-28)**
-> State: written, host tests and simulation pass, release image built. NOT tested on hardware.
+> State: written, host tests and simulation pass, release image built, pushed to GitHub. NOT tested on hardware.
 > Board: JNX-NPG-1L rev 1.9.
 > Next: flash 1 assembled board, do the bench check below, tune the two times if needed.
 
@@ -21,11 +21,13 @@
 ## Builds
 - `scripts/build.ps1` -> `release/` (press).
 - `scripts/build.ps1 -Environment onrelease` -> `build/onrelease/` (release).
-- 0.9.1 images and source: `release/v0.9.1/` (on the build PC only, not on GitHub).
+- 0.9.1 images: `release/v0.9.1/` (its source is on the build PC only).
 - `scripts/test.ps1` runs unit tests and `tests/sim_app.c`, which runs the real main.c.
 
-## Open question for the owner
-The older RF relay daughter board: change it to press too, or keep `onrelease` / 0.9.1?
+## Which firmware for which board (owner decision, 2026-12-28)
+- JNX-NPG-1L rev 1.9: 0.10.0 from `release/` (fires on press).
+- Older RF relay daughter board: stays on release. Keep 0.9.1; do not flash `release/firmware.bin`
+  or run `scripts/flash.ps1` on it, both are the press version.
 
 ## Bench check on rev 1.9
 - Exit button held 60 s: one pulse. Remote held 60 s, near and at the longest range: one pulse.

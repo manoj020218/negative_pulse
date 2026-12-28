@@ -12,6 +12,9 @@ Host-side logic tests pass. Physical RF timing and programmer operation still
 require confirmation on the production PCB; no hardware-flash success is
 claimed without a connected programmer response.
 
+**Which board:** `release/` and `scripts/flash.ps1` are the fire-on-press version, for
+JNX-NPG-1L only. The older RF relay daughter board stays on release: keep 0.9.1 on it.
+
 ## Commands
 
 ```powershell
@@ -44,7 +47,7 @@ journaling is described in [docs/STORAGE.md](docs/STORAGE.md).
 - Default relay pulse: 500 ms
 - Trigger: once on press; remote re-arms after 1 s of silence
 - Cool period after each pulse: 2 s
-- Firmware version: 0.10.0 (0.9.1 backup: `release/v0.9.1`, on the build PC only)
+- Firmware version: 0.10.0 (0.9.1 images: `release/v0.9.1`)
 - Release image: 3,124 bytes flash and 312 bytes RAM (built, not yet hardware tested)
 
 The latest measured image usage is written to `release/size.txt` after
