@@ -26,7 +26,7 @@ Seen from the wire side: LEARN button (STATUS and PWR LEDs behind it) | CTR+ | C
 | Video door phone gives 4 to 12 V | + to CTR+, - to CTR- |
 
 ## Firmware
-Pins and polarity match firmware 0.9.1 (PA2 HIGH = relay ON). It fires when the input is RELEASED, once per press. Next version (planned, not written yet) fires on PRESS: see `RF Circuit/firmware/NEXT_VERSION_FIRE_ON_PRESS.md`.
+Use firmware 0.10.0 (PA2 HIGH = relay ON). It fires once when the input is PRESSED, a long hold gives one pulse only, and a 2 s cool period follows each pulse. Not yet tested on hardware: see `RF Circuit/firmware/NEXT_VERSION_FIRE_ON_PRESS.md`.
 
 ## Bench test before production
 1. T1 open, 12 V on J1: 5 V rail, LEDs, learn, relay click. No click during power up or programming.
