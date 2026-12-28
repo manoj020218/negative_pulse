@@ -1,0 +1,231 @@
+(footprint "SW_PUSH_6mm_H5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=5mm")
+	(tags "tact sw push 6mm")
+	(property "Reference" "REF**"
+		(at 3.25 -2 0)
+		(layer "F.SilkS")
+		(uuid "a62ef672-3705-4cc9-9fc0-f6d91587c3f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_PUSH_6mm_H5mm"
+		(at 3.75 6.7 0)
+		(layer "F.Fab")
+		(uuid "032db3f6-ad1a-406c-8556-5fdaafe78b8f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ae99384-bc10-4455-9d25-966743119cc9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0384cf59-d9f5-419a-bdfd-402d053e0606")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.25 1.5)
+		(end -0.25 3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e903cbf-59b2-4b67-b225-4eb79463bfdc")
+	)
+	(fp_line
+		(start 1 5.5)
+		(end 5.5 5.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "44f085b3-03fa-4cd1-b7f0-f7ec753153e9")
+	)
+	(fp_line
+		(start 5.5 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b25fc465-4162-4e95-a3b2-44818e1bb564")
+	)
+	(fp_line
+		(start 6.75 3)
+		(end 6.75 1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "540d00ad-b6ef-4a8e-af64-7bfacf1491bc")
+	)
+	(fp_line
+		(start 0.25 -0.75)
+		(end 3.25 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5d04fd3b-ae6a-44cd-b8d8-7b4dd1eef61d")
+	)
+	(fp_line
+		(start 0.25 5.25)
+		(end 0.25 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8238f1c5-119a-4025-8ec2-736687c10aea")
+	)
+	(fp_line
+		(start 3.25 -0.75)
+		(end 6.25 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fb2e344d-1c2b-4b16-9e35-9b0ab4e0718e")
+	)
+	(fp_line
+		(start 6.25 -0.75)
+		(end 6.25 5.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "39b3f493-a3d0-468c-89b2-078e4ee59551")
+	)
+	(fp_line
+		(start 6.25 5.25)
+		(end 0.25 5.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "120c3e44-eef4-44ef-b6e2-5ce21b0f2319")
+	)
+	(fp_circle
+		(center 3.25 2.25)
+		(end 1.25 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f3054d0c-200f-49f6-8293-67b63d5e231f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.25 2.25 0)
+		(layer "F.Fab")
+		(uuid "fe5e3af2-c32d-4e6d-b7f0-1f39e80966b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect (start -1.06 -1.4) (end 7.56 5.9) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(pad "1" thru_hole circle
+		(at 0 0 90)
+		(size 2.1 2.1)
+		(drill 1.1)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "b864a9cd-14df-466a-a005-4890911321e2")
+	)
+	(pad "1" thru_hole circle
+		(at 3.25 -0.27 90)
+		(size 2.1 2.1)
+		(drill 1.2)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "b864a9cd-14df-466a-a005-4890911321e2")
+	)
+	(pad "1" thru_hole circle
+		(at 6.5 0 90)
+		(size 2.1 2.1)
+		(drill 1.1)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "242a928e-bbaf-4fca-9ae8-45bc3598ace2")
+	)
+	(pad "2" thru_hole circle
+		(at 0 4.5 90)
+		(size 2.1 2.1)
+		(drill 1.1)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "1453d0c0-83e0-4327-8be9-b0a40fc0c74d")
+	)
+	(pad "2" thru_hole circle
+		(at 3.25 4.77 90)
+		(size 2.1 2.1)
+		(drill 1.2)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "1453d0c0-83e0-4327-8be9-b0a40fc0c74d")
+	)
+	(pad "2" thru_hole circle
+		(at 6.5 4.5 90)
+		(size 2.1 2.1)
+		(drill 1.1)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "27af8385-1483-4250-92cc-f060d2c64632")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
