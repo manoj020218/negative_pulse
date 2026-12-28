@@ -1,0 +1,2 @@
+pins 93 mismatches [] | top tracks/vias 0 | holes board 48 drill file 48 | "Plated" left in drill: 0
+PASS
