@@ -47,7 +47,7 @@ journaling is described in [docs/STORAGE.md](docs/STORAGE.md).
 - Default relay pulse: 500 ms
 - Trigger: once on press; remote re-arms after 1 s of silence
 - Cool period after each pulse: 2 s
-- Firmware version: 0.10.0 (0.9.1 images: `release/v0.9.1`)
+- Firmware version: 0.10.0 (0.9.1 images and source: `release/v0.9.1`)
 - Release image: 3,124 bytes flash and 312 bytes RAM (built, not yet hardware tested)
 
 The latest measured image usage is written to `release/size.txt` after

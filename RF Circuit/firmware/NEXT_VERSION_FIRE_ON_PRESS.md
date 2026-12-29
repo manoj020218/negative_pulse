@@ -21,7 +21,7 @@
 ## Builds
 - `scripts/build.ps1` -> `release/` (press).
 - `scripts/build.ps1 -Environment onrelease` -> `build/onrelease/` (release).
-- 0.9.1 images: `release/v0.9.1/` (its source is on the build PC only).
+- 0.9.1 images and source: `release/v0.9.1/`.
 - `scripts/test.ps1` runs unit tests and `tests/sim_app.c`, which runs the real main.c.
 
 ## Which firmware for which board (owner decision, 2026-12-28)
