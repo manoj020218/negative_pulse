@@ -33,6 +33,7 @@ Order file: `fab/JNX-NPG-1L_rev1.9_GERBERS.zip`, sha256 starts `c319a16a`, same 
 | Changes to tracks, holes or outline | Not without owner approval |
 
 Log: 2026-12-28 sent by owner. No questions yet.
+2026-12-29 quote received: CEM-1 (supplier wrote "CM1"), 35 um copper, green mask, black legend. Black legend is good: the top has no mask and CEM-1 is light coloured. Still to confirm: thickness 1.6 mm, NPTH holes, bottom-only mask, HASL finish, one-time charges, single boards or panel. Not confirmed as ordered.
 
 ## Customer row
 Seen from the wire side: LEARN button (STATUS and PWR LEDs behind it) | CTR+ | CTR- | S2 (exit input) | S1 (GND) | L2 (relay NO, about -44 V) | L1 (GND)

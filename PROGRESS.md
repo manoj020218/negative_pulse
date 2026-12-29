@@ -1,10 +1,12 @@
 # JNX-NPG-1L project status
 
-> **RESUME HERE (updated 2026-12-28)**
+> **RESUME HERE (updated 2026-12-29)**
 > PCB: Rev 1.9 sent to the fabricator for bare boards (2026-12-28). Waiting for questions or confirmation. Answers: `PCB_LowCost_1Layer_Rev1_9/README.md`, "Fabricator questions".
 > Firmware: 0.10.0 (fires once on press) built, passes PC tests, NOT tested on hardware. Folder `..\RF Circuit`, image `release\firmware.bin`.
 > Older RF relay daughter board: stays on 0.9.1, fires on release (`..\RF Circuit\release\v0.9.1`).
 > GitHub https://github.com/manoj020218/negative_pulse: PCB Rev 1.4, 1.8, 1.9 and firmware 0.10.0 (`13275ee`), firmware 0.9.1 (images and source) and this status file. Only on the PC: `.elf` files, build tools.
+> Stencil: `Stencil_Rev1_9/JNX-NPG-1L_rev1.9_STENCIL_bottom.zip` (bottom side, 0.12 mm steel). Hot plate: SMT first, through-hole after, Sn63/Pb37 paste, try one board first (CEM-1 is heat sensitive).
+> Quote received 2026-12-29 (CEM-1, 35 um, green mask, black legend); open points are in the board README log.
 > Next: 1) answer the fabricator, 2) buy parts for 3 to 5 boards (`fab` BOM), 3) assemble 3 to 5, 4) flash 0.10.0, 5) bench test (board README and `..\RF Circuit\firmware\NEXT_VERSION_FIRE_ON_PRESS.md`), 6) assemble the rest.
 > Not confirmed: H3/H4 against the enclosure as a separate measurement (overall paper fit was OK), C5 recharge 2 s after a pulse, relay life at 44 V.
 
