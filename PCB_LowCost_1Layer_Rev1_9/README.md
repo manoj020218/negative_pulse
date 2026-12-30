@@ -17,6 +17,9 @@
 > Rev 1.9 (2026-12-28, owner, cost): R1 and R10 = 1k, R6 and R12 = 22k, C2 and C7 = 1206, D3 and D4 = RS1MF, both LEDs green. R9 10R kept (RF supply filter), D5 kept (input protection), R3 / R4 must stay 22k (10k would run too hot). Bench test the exit input on the longest cable because R12 is now 22k.
 > Rev0.3 and the unfinished Rev0.4 work folder were not touched. Rev 1.4, 1.8 and 1.9 are in git at https://github.com/manoj020218/negative_pulse; Rev 1.5 to 1.7 were steps in between and are only on the PC.
 
+## BOM
+Use `../BOM_Rev1_9/JNX-NPG-1L_rev1.9_BOM_FREEZE.csv` (frozen 2026-12-30, MCU CH32V002J4M6). The BOM in `fab` is older and lists the V003.
+
 ## Fabricator questions
 Order file: `fab/JNX-NPG-1L_rev1.9_GERBERS.zip`, sha256 starts `c319a16a`, same file on GitHub (commit `fc8973b`).
 
@@ -45,7 +48,7 @@ Seen from the wire side: LEARN button (STATUS and PWR LEDs behind it) | CTR+ | C
 | Video door phone gives 4 to 12 V | + to CTR+, - to CTR- |
 
 ## Firmware
-Use firmware 0.10.0 (PA2 HIGH = relay ON). It fires once when the input is PRESSED, a long hold gives one pulse only, and a 2 s cool period follows each pulse. Not yet tested on hardware: see `RF Circuit/firmware/NEXT_VERSION_FIRE_ON_PRESS.md`.
+The frozen BOM uses CH32V002J4M6, which needs its own firmware build (not made yet). Firmware 0.10.0 is for CH32V003 only (PA2 HIGH = relay ON). It fires once when the input is PRESSED, a long hold gives one pulse only, and a 2 s cool period follows each pulse. Not yet tested on hardware: see `RF Circuit/firmware/NEXT_VERSION_FIRE_ON_PRESS.md`.
 
 ## Bench test before production
 1. T1 open, 12 V on J1: 5 V rail, LEDs, learn, relay click. No click during power up or programming.
